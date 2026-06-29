@@ -1,0 +1,436 @@
+[0m11:33:14.104400 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 11:33:14.127636 | ea3ae166-3325-456a-8cb0-4a8a657c4566 ==============================
+[0m11:33:14.127636 [info ] [MainThread]: Running with dbt=1.11.11
+[0m11:33:14.128482 [debug] [MainThread]: running dbt with arguments {'quiet': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'log_cache_events': 'False', 'no_print': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'static_parser': 'True', 'log_format': 'default', 'introspect': 'True', 'warn_error': 'None', 'target_path': 'None', 'write_json': 'True', 'empty': 'None', 'invocation_command': 'dbt init retailpulse', 'version_check': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'partial_parse': 'True', 'printer_width': '80', 'log_path': 'logs', 'profiles_dir': '/Users/shivnandanjha/.dbt', 'use_experimental_parser': 'False'}
+[0m11:33:14.150654 [debug] [MainThread]: Starter project path: /Volumes/Crucial X9/Data Analytics/RetailPulse/.venv/lib/python3.12/site-packages/dbt/include/starter_project
+[0m11:33:14.259324 [info ] [MainThread]: 
+Your new dbt project "retailpulse" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:33:14.259769 [info ] [MainThread]: Setting up your profile.
+[0m11:33:43.918389 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m11:33:43.918870 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m11:33:43.919081 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m11:36:06.172766 [info ] [MainThread]: Profile retailpulse written to /Users/shivnandanjha/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m11:36:06.209505 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 172.15468, "process_in_blocks": "0", "process_kernel_time": 0.235518, "process_mem_max_rss": "138706944", "process_out_blocks": "0", "process_user_time": 1.245626}
+[0m11:36:06.210469 [debug] [MainThread]: Command `dbt init` succeeded at 11:36:06.210343 after 172.16 seconds
+[0m11:36:06.210805 [debug] [MainThread]: Flushing usage events
+[0m11:37:15.442888 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 11:37:15.464240 | acb4159f-37e5-4892-bc08-16f126dee697 ==============================
+[0m11:37:15.464240 [info ] [MainThread]: Running with dbt=1.11.11
+[0m11:37:15.465018 [debug] [MainThread]: running dbt with arguments {'warn_error': 'None', 'printer_width': '80', 'quiet': 'False', 'cache_selected_only': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'invocation_command': 'dbt init retailpulse', 'write_json': 'True', 'profiles_dir': '/Users/shivnandanjha/.dbt', 'send_anonymous_usage_stats': 'True', 'use_experimental_parser': 'False', 'partial_parse': 'True', 'introspect': 'True', 'log_format': 'default', 'version_check': 'True', 'target_path': 'None', 'fail_fast': 'False', 'use_colors': 'True', 'no_print': 'None', 'log_path': 'logs', 'static_parser': 'True', 'log_cache_events': 'False', 'empty': 'None', 'debug': 'False'}
+[0m11:37:15.476548 [info ] [MainThread]: A project called retailpulse already exists here.
+[0m11:37:15.479802 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 0.07796662, "process_in_blocks": "0", "process_kernel_time": 0.15495, "process_mem_max_rss": "115032064", "process_out_blocks": "0", "process_user_time": 1.014435}
+[0m11:37:15.480241 [debug] [MainThread]: Command `dbt init` succeeded at 11:37:15.480155 after 0.08 seconds
+[0m11:37:15.480496 [debug] [MainThread]: Flushing usage events
+[0m11:37:40.126953 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 11:37:40.147770 | db2b11d3-6473-4408-aab5-794e75385e18 ==============================
+[0m11:37:40.147770 [info ] [MainThread]: Running with dbt=1.11.11
+[0m11:37:40.148580 [debug] [MainThread]: running dbt with arguments {'use_experimental_parser': 'False', 'debug': 'False', 'target_path': 'None', 'use_colors': 'True', 'no_print': 'None', 'version_check': 'True', 'empty': 'None', 'invocation_command': 'dbt init retailpulse', 'send_anonymous_usage_stats': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'warn_error': 'None', 'write_json': 'True', 'log_cache_events': 'False', 'quiet': 'False', 'cache_selected_only': 'False', 'introspect': 'True', 'fail_fast': 'False', 'profiles_dir': '/Users/shivnandanjha/.dbt', 'log_format': 'default', 'printer_width': '80', 'static_parser': 'True', 'log_path': 'logs', 'partial_parse': 'True'}
+[0m11:37:40.164444 [debug] [MainThread]: Starter project path: /Volumes/Crucial X9/Data Analytics/RetailPulse/.venv/lib/python3.12/site-packages/dbt/include/starter_project
+[0m11:37:40.287263 [info ] [MainThread]: 
+Your new dbt project "retailpulse" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:37:40.287648 [info ] [MainThread]: Setting up your profile.
+[0m11:37:52.625930 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m11:37:52.626377 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m11:37:52.626590 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m11:38:57.734832 [info ] [MainThread]: Profile retailpulse written to /Users/shivnandanjha/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m11:38:57.740304 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 77.65101, "process_in_blocks": "0", "process_kernel_time": 0.221523, "process_mem_max_rss": "140181504", "process_out_blocks": "0", "process_user_time": 1.237637}
+[0m11:38:57.741581 [debug] [MainThread]: Command `dbt init` succeeded at 11:38:57.741449 after 77.65 seconds
+[0m11:38:57.742032 [debug] [MainThread]: Flushing usage events
+[0m11:39:08.114248 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 11:39:08.142450 | 300afa0d-7c23-40e9-b63e-c6b7774caace ==============================
+[0m11:39:08.142450 [info ] [MainThread]: Running with dbt=1.11.11
+[0m11:39:08.143461 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'log_path': 'logs', 'cache_selected_only': 'False', 'debug': 'False', 'indirect_selection': 'eager', 'target_path': 'None', 'printer_width': '80', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'use_experimental_parser': 'False', 'no_print': 'None', 'write_json': 'True', 'version_check': 'True', 'send_anonymous_usage_stats': 'True', 'empty': 'None', 'log_cache_events': 'False', 'profiles_dir': '/Users/shivnandanjha/.dbt', 'warn_error': 'None', 'use_colors': 'True', 'introspect': 'True', 'quiet': 'False', 'invocation_command': 'dbt debug', 'partial_parse': 'True', 'log_format': 'default'}
+[0m11:39:08.163599 [info ] [MainThread]: dbt version: 1.11.11
+[0m11:39:08.164000 [info ] [MainThread]: python version: 3.12.10
+[0m11:39:08.164191 [info ] [MainThread]: python path: /Volumes/Crucial X9/Data Analytics/RetailPulse/.venv/bin/python3.12
+[0m11:39:08.164365 [info ] [MainThread]: os info: macOS-26.5.1-arm64-arm-64bit
+[0m11:39:08.591912 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m11:39:08.592268 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m11:39:08.592562 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m11:39:08.637700 [info ] [MainThread]: Using profiles dir at /Users/shivnandanjha/.dbt
+[0m11:39:08.637983 [info ] [MainThread]: Using profiles.yml file at /Users/shivnandanjha/.dbt/profiles.yml
+[0m11:39:08.638173 [info ] [MainThread]: Using dbt_project.yml file at /Volumes/Crucial X9/Data Analytics/RetailPulse/dbt_project.yml
+[0m11:39:08.638673 [info ] [MainThread]: adapter type: snowflake
+[0m11:39:08.638854 [info ] [MainThread]: adapter version: 1.11.6
+[0m11:39:08.639020 [info ] [MainThread]: Configuration:
+[0m11:39:08.639177 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m11:39:08.639325 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m11:39:08.639474 [info ] [MainThread]: Required dependencies:
+[0m11:39:08.639685 [debug] [MainThread]: Executing "git --help"
+[0m11:39:08.657362 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m11:39:08.658000 [debug] [MainThread]: STDERR: "b''"
+[0m11:39:08.658246 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m11:39:08.658827 [info ] [MainThread]: Connection:
+[0m11:39:08.659145 [info ] [MainThread]:   account: MJQDLMG-MO93830
+[0m11:39:08.659324 [info ] [MainThread]:   user: shivnandanjha
+[0m11:39:08.659487 [info ] [MainThread]:   database: ecommercedb
+[0m11:39:08.659643 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m11:39:08.659791 [info ] [MainThread]:   role: dev
+[0m11:39:08.659945 [info ] [MainThread]:   schema: dve
+[0m11:39:08.660090 [info ] [MainThread]:   authenticator: None
+[0m11:39:08.660242 [info ] [MainThread]:   oauth_client_id: None
+[0m11:39:08.660388 [info ] [MainThread]:   query_tag: None
+[0m11:39:08.660535 [info ] [MainThread]:   client_session_keep_alive: False
+[0m11:39:08.660688 [info ] [MainThread]:   host: None
+[0m11:39:08.660835 [info ] [MainThread]:   port: None
+[0m11:39:08.660978 [info ] [MainThread]:   proxy_host: None
+[0m11:39:08.661131 [info ] [MainThread]:   proxy_port: None
+[0m11:39:08.661274 [info ] [MainThread]:   protocol: None
+[0m11:39:08.661416 [info ] [MainThread]:   connect_retries: 1
+[0m11:39:08.661553 [info ] [MainThread]:   connect_timeout: None
+[0m11:39:08.661692 [info ] [MainThread]:   retry_on_database_errors: False
+[0m11:39:08.661833 [info ] [MainThread]:   retry_all: False
+[0m11:39:08.661975 [info ] [MainThread]:   insecure_mode: False
+[0m11:39:08.662112 [info ] [MainThread]:   reuse_connections: True
+[0m11:39:08.662256 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m11:39:08.662397 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m11:39:08.662802 [info ] [MainThread]: Registered adapter: snowflake=1.11.6
+[0m11:39:08.749264 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m11:39:08.787471 [debug] [MainThread]: Using snowflake connection "debug"
+[0m11:39:08.787762 [debug] [MainThread]: On debug: select 1 as id
+[0m11:39:08.787945 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m11:39:09.567621 [debug] [MainThread]: Snowflake adapter: Error running SQL: select 1 as id
+[0m11:39:09.568190 [debug] [MainThread]: Snowflake adapter: Rolling back transaction.
+[0m11:39:09.568643 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m11:39:09.569157 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m11:39:09.569463 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </Volumes/Crucial X9/Data Analytics/RetailPulse/dbt_project.yml> not found
+
+[0m11:39:09.569759 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  250001 (08001): Failed to connect to DB: MJQDLMG-MO93830.snowflakecomputing.com:443. Role 'DEV' specified in the connect string does not exist or not authorized. Contact your local system administrator, or attempt to login with another role, e.g. PUBLIC.
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m11:39:09.576277 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 1.5020503, "process_in_blocks": "0", "process_kernel_time": 0.360043, "process_mem_max_rss": "162070528", "process_out_blocks": "0", "process_user_time": 1.463302}
+[0m11:39:09.577373 [debug] [MainThread]: Command `dbt debug` failed at 11:39:09.577224 after 1.50 seconds
+[0m11:39:09.577744 [debug] [MainThread]: Connection 'debug' was left open.
+[0m11:39:09.578017 [debug] [MainThread]: On debug: No close available on handle
+[0m11:39:09.578289 [debug] [MainThread]: Flushing usage events
+[0m11:41:05.551072 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 11:41:05.573972 | 3f9cd4d6-48a6-466f-a5fe-7099c1466461 ==============================
+[0m11:41:05.573972 [info ] [MainThread]: Running with dbt=1.11.11
+[0m11:41:05.574808 [debug] [MainThread]: running dbt with arguments {'empty': 'None', 'partial_parse': 'True', 'log_format': 'default', 'printer_width': '80', 'profiles_dir': '/Users/shivnandanjha/.dbt', 'quiet': 'False', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'introspect': 'True', 'warn_error': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_experimental_parser': 'False', 'log_path': 'logs', 'target_path': 'None', 'no_print': 'None', 'indirect_selection': 'eager', 'version_check': 'True', 'use_colors': 'True', 'log_cache_events': 'False', 'invocation_command': 'dbt init retailpulse', 'fail_fast': 'False', 'static_parser': 'True', 'cache_selected_only': 'False', 'debug': 'False'}
+[0m11:41:05.595693 [debug] [MainThread]: Starter project path: /Volumes/Crucial X9/Data Analytics/RetailPulse/.venv/lib/python3.12/site-packages/dbt/include/starter_project
+[0m11:41:05.722418 [info ] [MainThread]: 
+Your new dbt project "retailpulse" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:41:05.722904 [info ] [MainThread]: Setting up your profile.
+[0m11:41:51.122784 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m11:41:51.123419 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m11:41:51.123634 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m11:43:30.579978 [info ] [MainThread]: Profile retailpulse written to /Users/shivnandanjha/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m11:43:30.585325 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 145.05585, "process_in_blocks": "0", "process_kernel_time": 0.247078, "process_mem_max_rss": "140066816", "process_out_blocks": "0", "process_user_time": 1.262998}
+[0m11:43:30.587006 [debug] [MainThread]: Command `dbt init` succeeded at 11:43:30.586817 after 145.06 seconds
+[0m11:43:30.587586 [debug] [MainThread]: Flushing usage events
+[0m11:47:31.191325 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 11:47:31.218244 | 90142f2f-12de-4506-8712-c041529ae7f3 ==============================
+[0m11:47:31.218244 [info ] [MainThread]: Running with dbt=1.11.11
+[0m11:47:31.219076 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'log_format': 'default', 'cache_selected_only': 'False', 'use_experimental_parser': 'False', 'target_path': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'debug': 'False', 'empty': 'None', 'no_print': 'None', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'profiles_dir': '/Users/shivnandanjha/.dbt', 'static_parser': 'True', 'log_path': 'logs', 'quiet': 'False', 'use_colors': 'True', 'invocation_command': 'dbt init retailpulse', 'indirect_selection': 'eager', 'warn_error': 'None'}
+[0m11:47:31.238327 [info ] [MainThread]: A project called retailpulse already exists here.
+[0m11:47:31.241405 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 0.08941029, "process_in_blocks": "0", "process_kernel_time": 0.232985, "process_mem_max_rss": "116211712", "process_out_blocks": "0", "process_user_time": 1.027859}
+[0m11:47:31.241973 [debug] [MainThread]: Command `dbt init` succeeded at 11:47:31.241853 after 0.09 seconds
+[0m11:47:31.242273 [debug] [MainThread]: Flushing usage events
+[0m11:47:40.126006 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 11:47:40.146677 | fee76d79-c7c8-4a6b-b75f-adaa017eec4d ==============================
+[0m11:47:40.146677 [info ] [MainThread]: Running with dbt=1.11.11
+[0m11:47:40.147448 [debug] [MainThread]: running dbt with arguments {'fail_fast': 'False', 'empty': 'None', 'target_path': 'None', 'no_print': 'None', 'warn_error': 'None', 'debug': 'False', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'profiles_dir': '/Users/shivnandanjha/.dbt', 'static_parser': 'True', 'log_format': 'default', 'invocation_command': 'dbt init retailpulse', 'introspect': 'True', 'log_path': 'logs', 'printer_width': '80', 'write_json': 'True', 'cache_selected_only': 'False', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'use_experimental_parser': 'False', 'version_check': 'True', 'log_cache_events': 'False', 'use_colors': 'True'}
+[0m11:47:40.160130 [debug] [MainThread]: Starter project path: /Volumes/Crucial X9/Data Analytics/RetailPulse/.venv/lib/python3.12/site-packages/dbt/include/starter_project
+[0m11:47:40.272388 [info ] [MainThread]: 
+Your new dbt project "retailpulse" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:47:40.272744 [info ] [MainThread]: Setting up your profile.
+[0m11:47:45.006802 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m11:47:45.007282 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m11:47:45.007494 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m11:48:49.491444 [info ] [MainThread]: Profile retailpulse written to /Users/shivnandanjha/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m11:48:49.494975 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 69.40633, "process_in_blocks": "0", "process_kernel_time": 0.239409, "process_mem_max_rss": "140279808", "process_out_blocks": "0", "process_user_time": 1.239523}
+[0m11:48:49.495718 [debug] [MainThread]: Command `dbt init` succeeded at 11:48:49.495628 after 69.41 seconds
+[0m11:48:49.496005 [debug] [MainThread]: Flushing usage events
+[0m12:02:52.924346 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 12:02:52.945715 | 54ecc7bc-a173-4505-bfc0-19cbafb39c15 ==============================
+[0m12:02:52.945715 [info ] [MainThread]: Running with dbt=1.11.11
+[0m12:02:52.946500 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'fail_fast': 'False', 'log_cache_events': 'False', 'use_colors': 'True', 'send_anonymous_usage_stats': 'True', 'printer_width': '80', 'target_path': 'None', 'warn_error': 'None', 'empty': 'None', 'debug': 'False', 'profiles_dir': '/Users/shivnandanjha/.dbt', 'quiet': 'False', 'use_experimental_parser': 'False', 'invocation_command': 'dbt debug', 'version_check': 'True', 'introspect': 'True', 'log_format': 'default', 'no_print': 'None', 'cache_selected_only': 'False', 'log_path': 'logs', 'static_parser': 'True'}
+[0m12:02:52.964544 [info ] [MainThread]: dbt version: 1.11.11
+[0m12:02:52.964892 [info ] [MainThread]: python version: 3.12.10
+[0m12:02:52.965089 [info ] [MainThread]: python path: /Volumes/Crucial X9/Data Analytics/RetailPulse/.venv/bin/python3.12
+[0m12:02:52.965272 [info ] [MainThread]: os info: macOS-26.5.1-arm64-arm-64bit
+[0m12:02:53.341903 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m12:02:53.342304 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m12:02:53.342592 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m12:02:53.391885 [info ] [MainThread]: Using profiles dir at /Users/shivnandanjha/.dbt
+[0m12:02:53.392323 [info ] [MainThread]: Using profiles.yml file at /Users/shivnandanjha/.dbt/profiles.yml
+[0m12:02:53.392537 [info ] [MainThread]: Using dbt_project.yml file at /Volumes/Crucial X9/Data Analytics/RetailPulse/dbt_project.yml
+[0m12:02:53.393220 [info ] [MainThread]: adapter type: snowflake
+[0m12:02:53.393413 [info ] [MainThread]: adapter version: 1.11.6
+[0m12:02:53.393594 [info ] [MainThread]: Configuration:
+[0m12:02:53.393761 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m12:02:53.393921 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m12:02:53.394082 [info ] [MainThread]: Required dependencies:
+[0m12:02:53.394308 [debug] [MainThread]: Executing "git --help"
+[0m12:02:53.419900 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:02:53.420627 [debug] [MainThread]: STDERR: "b''"
+[0m12:02:53.420880 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:02:53.421107 [info ] [MainThread]: Connection:
+[0m12:02:53.421358 [info ] [MainThread]:   account: MJQDLMG-MO93830
+[0m12:02:53.421532 [info ] [MainThread]:   user: shivnandanjha
+[0m12:02:53.421695 [info ] [MainThread]:   database: ECOMMERCEDB
+[0m12:02:53.421856 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m12:02:53.422005 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m12:02:53.422263 [info ] [MainThread]:   schema: DEV
+[0m12:02:53.422572 [info ] [MainThread]:   authenticator: None
+[0m12:02:53.422778 [info ] [MainThread]:   oauth_client_id: None
+[0m12:02:53.422963 [info ] [MainThread]:   query_tag: None
+[0m12:02:53.423132 [info ] [MainThread]:   client_session_keep_alive: False
+[0m12:02:53.423299 [info ] [MainThread]:   host: None
+[0m12:02:53.423463 [info ] [MainThread]:   port: None
+[0m12:02:53.423623 [info ] [MainThread]:   proxy_host: None
+[0m12:02:53.423797 [info ] [MainThread]:   proxy_port: None
+[0m12:02:53.423956 [info ] [MainThread]:   protocol: None
+[0m12:02:53.424118 [info ] [MainThread]:   connect_retries: 1
+[0m12:02:53.424269 [info ] [MainThread]:   connect_timeout: None
+[0m12:02:53.424425 [info ] [MainThread]:   retry_on_database_errors: False
+[0m12:02:53.424586 [info ] [MainThread]:   retry_all: False
+[0m12:02:53.424739 [info ] [MainThread]:   insecure_mode: False
+[0m12:02:53.424896 [info ] [MainThread]:   reuse_connections: True
+[0m12:02:53.425051 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m12:02:53.425206 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m12:02:53.425684 [info ] [MainThread]: Registered adapter: snowflake=1.11.6
+[0m12:02:53.517899 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m12:02:53.557664 [debug] [MainThread]: Using snowflake connection "debug"
+[0m12:02:53.557976 [debug] [MainThread]: On debug: select 1 as id
+[0m12:02:53.558164 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m12:02:55.095584 [debug] [MainThread]: SQL status: SUCCESS 1 in 1.537 seconds
+[0m12:02:55.096583 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m12:02:55.096891 [info ] [MainThread]: [31m1 check failed:[0m
+[0m12:02:55.097171 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </Volumes/Crucial X9/Data Analytics/RetailPulse/dbt_project.yml> not found
+
+[0m12:02:55.101502 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 2.2182825, "process_in_blocks": "0", "process_kernel_time": 0.374735, "process_mem_max_rss": "161923072", "process_out_blocks": "0", "process_user_time": 1.504845}
+[0m12:02:55.101898 [debug] [MainThread]: Command `dbt debug` failed at 12:02:55.101812 after 2.22 seconds
+[0m12:02:55.102188 [debug] [MainThread]: Connection 'debug' was left open.
+[0m12:02:55.102380 [debug] [MainThread]: On debug: Close
+[0m12:02:55.248049 [debug] [MainThread]: Flushing usage events
+[0m12:03:40.488389 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 12:03:40.515370 | 91024f63-4dc3-4a2d-b4bb-2ad1df12ed0f ==============================
+[0m12:03:40.515370 [info ] [MainThread]: Running with dbt=1.11.11
+[0m12:03:40.516215 [debug] [MainThread]: running dbt with arguments {'introspect': 'True', 'static_parser': 'True', 'fail_fast': 'False', 'cache_selected_only': 'False', 'indirect_selection': 'eager', 'use_colors': 'True', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': 'logs', 'quiet': 'False', 'log_format': 'default', 'target_path': 'None', 'printer_width': '80', 'profiles_dir': '/Users/shivnandanjha/.dbt', 'use_experimental_parser': 'False', 'invocation_command': 'dbt init retailpulse', 'empty': 'None', 'debug': 'False', 'write_json': 'True', 'version_check': 'True', 'log_cache_events': 'False', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'partial_parse': 'True'}
+[0m12:03:40.538728 [debug] [MainThread]: Starter project path: /Volumes/Crucial X9/Data Analytics/RetailPulse/.venv/lib/python3.12/site-packages/dbt/include/starter_project
+[0m12:03:40.661289 [info ] [MainThread]: 
+Your new dbt project "retailpulse" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m12:03:40.661735 [info ] [MainThread]: Setting up your profile.
+[0m12:07:22.361170 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 12:07:22.387889 | 09664b95-0658-4741-ba32-443c1b9c0a87 ==============================
+[0m12:07:22.387889 [info ] [MainThread]: Running with dbt=1.11.11
+[0m12:07:22.388729 [debug] [MainThread]: running dbt with arguments {'quiet': 'False', 'cache_selected_only': 'False', 'use_experimental_parser': 'False', 'send_anonymous_usage_stats': 'True', 'introspect': 'True', 'printer_width': '80', 'debug': 'False', 'indirect_selection': 'eager', 'version_check': 'True', 'log_path': 'logs', 'empty': 'None', 'target_path': 'None', 'write_json': 'True', 'warn_error': 'None', 'no_print': 'None', 'invocation_command': 'dbt init retailpulse', 'partial_parse': 'True', 'fail_fast': 'False', 'log_format': 'default', 'log_cache_events': 'False', 'profiles_dir': '/Users/shivnandanjha/.dbt', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_colors': 'True'}
+[0m12:07:22.407452 [debug] [MainThread]: Starter project path: /Volumes/Crucial X9/Data Analytics/RetailPulse/.venv/lib/python3.12/site-packages/dbt/include/starter_project
+[0m12:07:22.496530 [info ] [MainThread]: 
+Your new dbt project "retailpulse" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m12:07:22.496887 [info ] [MainThread]: Setting up your profile.
+[0m12:07:26.552458 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m12:07:26.552930 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m12:07:26.553161 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m12:08:17.491170 [info ] [MainThread]: Profile retailpulse written to /Users/shivnandanjha/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m12:08:17.496472 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 55.175873, "process_in_blocks": "0", "process_kernel_time": 0.261537, "process_mem_max_rss": "137805824", "process_out_blocks": "0", "process_user_time": 1.22282}
+[0m12:08:17.497816 [debug] [MainThread]: Command `dbt init` succeeded at 12:08:17.497669 after 55.18 seconds
+[0m12:08:17.498266 [debug] [MainThread]: Flushing usage events
+[0m12:08:24.514838 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 12:08:24.537813 | 7108cf8a-3f43-434a-b2b6-70052a65467d ==============================
+[0m12:08:24.537813 [info ] [MainThread]: Running with dbt=1.11.11
+[0m12:08:24.538591 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'profiles_dir': '/Users/shivnandanjha/.dbt', 'introspect': 'True', 'write_json': 'True', 'warn_error': 'None', 'log_path': 'logs', 'target_path': 'None', 'empty': 'None', 'cache_selected_only': 'False', 'version_check': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'fail_fast': 'False', 'debug': 'False', 'no_print': 'None', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_cache_events': 'False', 'use_colors': 'True', 'printer_width': '80', 'invocation_command': 'dbt debug', 'quiet': 'False', 'log_format': 'default'}
+[0m12:08:24.552713 [info ] [MainThread]: dbt version: 1.11.11
+[0m12:08:24.553094 [info ] [MainThread]: python version: 3.12.10
+[0m12:08:24.553292 [info ] [MainThread]: python path: /Volumes/Crucial X9/Data Analytics/RetailPulse/.venv/bin/python3.12
+[0m12:08:24.553466 [info ] [MainThread]: os info: macOS-26.5.1-arm64-arm-64bit
+[0m12:08:24.805114 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m12:08:24.805536 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m12:08:24.805840 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m12:08:24.851139 [info ] [MainThread]: Using profiles dir at /Users/shivnandanjha/.dbt
+[0m12:08:24.851477 [info ] [MainThread]: Using profiles.yml file at /Users/shivnandanjha/.dbt/profiles.yml
+[0m12:08:24.851669 [info ] [MainThread]: Using dbt_project.yml file at /Volumes/Crucial X9/Data Analytics/RetailPulse/dbt_project.yml
+[0m12:08:24.852363 [info ] [MainThread]: adapter type: snowflake
+[0m12:08:24.852552 [info ] [MainThread]: adapter version: 1.11.6
+[0m12:08:24.852725 [info ] [MainThread]: Configuration:
+[0m12:08:24.852884 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m12:08:24.853038 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m12:08:24.853191 [info ] [MainThread]: Required dependencies:
+[0m12:08:24.853411 [debug] [MainThread]: Executing "git --help"
+[0m12:08:24.876202 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:08:24.876898 [debug] [MainThread]: STDERR: "b''"
+[0m12:08:24.877143 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:08:24.877358 [info ] [MainThread]: Connection:
+[0m12:08:24.877607 [info ] [MainThread]:   account: MJQDLMG-MO93830
+[0m12:08:24.877775 [info ] [MainThread]:   user: shivnandanjha
+[0m12:08:24.877931 [info ] [MainThread]:   database: ECOMMERCEDB
+[0m12:08:24.878090 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m12:08:24.878237 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m12:08:24.878388 [info ] [MainThread]:   schema: DEV
+[0m12:08:24.878539 [info ] [MainThread]:   authenticator: None
+[0m12:08:24.878690 [info ] [MainThread]:   oauth_client_id: None
+[0m12:08:24.878842 [info ] [MainThread]:   query_tag: None
+[0m12:08:24.878993 [info ] [MainThread]:   client_session_keep_alive: False
+[0m12:08:24.879144 [info ] [MainThread]:   host: None
+[0m12:08:24.879294 [info ] [MainThread]:   port: None
+[0m12:08:24.879439 [info ] [MainThread]:   proxy_host: None
+[0m12:08:24.879589 [info ] [MainThread]:   proxy_port: None
+[0m12:08:24.879736 [info ] [MainThread]:   protocol: None
+[0m12:08:24.879882 [info ] [MainThread]:   connect_retries: 1
+[0m12:08:24.880024 [info ] [MainThread]:   connect_timeout: None
+[0m12:08:24.880170 [info ] [MainThread]:   retry_on_database_errors: False
+[0m12:08:24.880316 [info ] [MainThread]:   retry_all: False
+[0m12:08:24.880459 [info ] [MainThread]:   insecure_mode: False
+[0m12:08:24.880604 [info ] [MainThread]:   reuse_connections: True
+[0m12:08:24.880747 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m12:08:24.880896 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m12:08:24.881299 [info ] [MainThread]: Registered adapter: snowflake=1.11.6
+[0m12:08:24.970014 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m12:08:25.010584 [debug] [MainThread]: Using snowflake connection "debug"
+[0m12:08:25.010869 [debug] [MainThread]: On debug: select 1 as id
+[0m12:08:25.011063 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m12:08:26.398071 [debug] [MainThread]: SQL status: SUCCESS 1 in 1.387 seconds
+[0m12:08:26.400685 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m12:08:26.401447 [info ] [MainThread]: [31m1 check failed:[0m
+[0m12:08:26.401986 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </Volumes/Crucial X9/Data Analytics/RetailPulse/dbt_project.yml> not found
+
+[0m12:08:26.406775 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 1.9296745, "process_in_blocks": "0", "process_kernel_time": 0.279917, "process_mem_max_rss": "162234368", "process_out_blocks": "0", "process_user_time": 1.389857}
+[0m12:08:26.407579 [debug] [MainThread]: Command `dbt debug` failed at 12:08:26.407343 after 1.93 seconds
+[0m12:08:26.408177 [debug] [MainThread]: Connection 'debug' was left open.
+[0m12:08:26.408531 [debug] [MainThread]: On debug: Close
+[0m12:08:26.553706 [debug] [MainThread]: Flushing usage events
+{"data":{"log_version":3,"version":"=2.0.0-preview.190"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"019f08f0-fd61-7473-a810-d3ace41308f8","level":"info","msg":"Running with dbt-fusion=2.0.0-preview.190","name":"MainReportVersion","pid":1618,"thread":"tokio-rt-worker","ts":"2026-06-27T11:57:19.090671Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"/Users/shivnandanjha/.local/bin/dbt license info --json --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"019f08f0-fd61-7473-a810-d3ace41308f8","level":"debug","msg":"running dbt-fusion with arguments {\"command\":\"license\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false}","name":"MainReportArgs","pid":1618,"thread":"tokio-rt-worker","ts":"2026-06-27T11:57:19.090699Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019f08f0-fd61-7473-a810-d3ace41308f8","level":"debug","msg":"No platform credentials found, skipping remote license","name":"Generic","pid":1618,"thread":"tokio-rt-worker","ts":"2026-06-27T11:57:19.300489Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019f08f0-fd61-7473-a810-d3ace41308f8","level":"debug","msg":"Requesting trial license from https://cloud.getdbt.com/api/private/trial-licenses/","name":"Generic","pid":1618,"thread":"tokio-rt-worker","ts":"2026-06-27T11:57:19.617509Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019f08f0-fd61-7473-a810-d3ace41308f8","level":"debug","msg":"Trial license retrieved","name":"Generic","pid":1618,"thread":"tokio-rt-worker","ts":"2026-06-27T11:57:20.489697Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019f08f0-fd61-7473-a810-d3ace41308f8","level":"debug","msg":"License loaded from trial license server","name":"Generic","pid":1618,"thread":"tokio-rt-worker","ts":"2026-06-27T11:57:20.585380Z"}}
+{"data":{"columns":[],"is_inline":true,"node_name":"license_info","output_format":"json","preview":"{\n  \"status\": \"valid\",\n  \"licensing_enabled\": true,\n  \"features\": [\n    \"compare\",\n    \"dbt-wizard\",\n    \"strict-static-analysis\"\n  ],\n  \"issued_at\": \"2026-06-27T11:57:20+00:00\",\n  \"expires_at\": \"2026-07-08T06:16:42+00:00\",\n  \"license_type\": \"trial\",\n  \"machine_id\": \"dba4f686d06a1716e8fc82b06917951f8be52f02a67489b254f48b1930e5aff7\",\n  \"days_remaining\": 10,\n  \"trial_start_date\": \"2026-06-24T06:16:42+00:00\"\n}","unique_id":"license.info"},"info":{"category":"","code":"Q041","extra":{},"invocation_id":"019f08f0-fd61-7473-a810-d3ace41308f8","level":"info","msg":"{\n  \"status\": \"valid\",\n  \"licensing_enabled\": true,\n  \"features\": [\n    \"compare\",\n    \"dbt-wizard\",\n    \"strict-static-analysis\"\n  ],\n  \"issued_at\": \"2026-06-27T11:57:20+00:00\",\n  \"expires_at\": \"2026-07-08T06:16:42+00:00\",\n  \"license_type\": \"trial\",\n  \"machine_id\": \"dba4f686d06a1716e8fc82b06917951f8be52f02a67489b254f48b1930e5aff7\",\n  \"days_remaining\": 10,\n  \"trial_start_date\": \"2026-06-24T06:16:42+00:00\"\n}","name":"ShowNode","pid":1618,"thread":"tokio-rt-worker","ts":"2026-06-27T11:57:20.678421Z"}}
+{"data":{"completed_at":"2026-06-27T11:57:20.890719Z","elapsed":1.8019170761108398,"success":true},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"019f08f0-fd61-7473-a810-d3ace41308f8","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'license' successfully [1.8s]","name":"CommandCompleted","pid":1618,"thread":"tokio-rt-worker","ts":"2026-06-27T11:57:20.891029Z"}}
+[0m17:35:12.369563 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 17:35:12.400425 | 27f9b8ae-d969-4aa2-976a-0710e6114248 ==============================
+[0m17:35:12.400425 [info ] [MainThread]: Running with dbt=1.11.11
+[0m17:35:12.401405 [debug] [MainThread]: running dbt with arguments {'log_path': 'logs', 'write_json': 'True', 'invocation_command': 'dbt run --select dim_customers', 'indirect_selection': 'eager', 'profiles_dir': '/Users/shivnandanjha/.dbt', 'printer_width': '80', 'quiet': 'False', 'partial_parse': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'fail_fast': 'False', 'log_format': 'default', 'send_anonymous_usage_stats': 'True', 'cache_selected_only': 'False', 'no_print': 'None', 'use_colors': 'True', 'empty': 'False', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'warn_error': 'None', 'use_experimental_parser': 'False', 'version_check': 'True', 'target_path': 'None', 'debug': 'False'}
+[0m17:35:12.402048 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /Volumes/Crucial X9/Data Analytics/RetailPulse/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m17:35:12.406000 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.078933455, "process_in_blocks": "0", "process_kernel_time": 0.228493, "process_mem_max_rss": "116080640", "process_out_blocks": "0", "process_user_time": 1.124247}
+[0m17:35:12.406559 [debug] [MainThread]: Command `dbt run` failed at 17:35:12.406466 after 0.08 seconds
+[0m17:35:12.406842 [debug] [MainThread]: Flushing usage events

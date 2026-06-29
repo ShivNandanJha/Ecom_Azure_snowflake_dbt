@@ -1,0 +1,60 @@
+# version : 2
+
+# models: 
+#    - name: dim_customers
+#      description: "This model represents the customers dimension table, containing customer-related attributes and information."
+
+#      columns:
+#          - name: customer_key
+#            description: "A unique identifier for each customer (surrogate key)."
+#            tests:
+#               - unique
+#               - not_null
+
+#          - name: customer_id
+#            description: "The unique identifier for each customer."
+#            tests:
+#               - unique
+#               - not_null
+
+version: 2
+
+models:
+  - name: dim_customers
+    description: >
+      Customer dimension containing one record per customer.
+      Used by the fact table for customer analysis.
+
+    columns:
+
+      - name: customer_key
+        description: Surrogate key generated from customer_id
+        tests:
+          - unique
+          - not_null
+
+      - name: customer_id
+        description: Business customer identifier
+        tests:
+          - not_null
+
+      - name: customer_age
+        description: Age of the customer
+
+      - name: age_group
+        description: Derived age bucket
+
+      - name: customer_gender
+        description: Standardized customer gender
+
+      - name: country
+        description: Customer country
+
+      - name: city
+        description: Customer city
+
+      - name: customer_segment
+        description: Customer segment
+
+      - name: membership_status
+        description: Loyalty membership tier

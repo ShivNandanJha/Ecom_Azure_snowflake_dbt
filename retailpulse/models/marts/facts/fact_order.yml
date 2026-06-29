@@ -1,0 +1,47 @@
+# version: 2
+
+# models:
+#   - name: fact_order
+
+#     columns:
+
+#       - name: order_key
+#         tests:
+#           - not_null
+
+#       - name: customer_key
+#         tests:
+#           - not_null
+
+#       - name: product_key
+#         tests:
+#           - not_null
+
+#       - name: date_key
+#         tests:
+#           - not_null
+
+version: 2
+
+models:
+  - name: fact_order
+
+    columns:
+
+      - name: customer_key
+        tests:
+          - relationships:
+              to: ref('dim_customer')
+              field: customer_key
+
+      - name: product_key
+        tests:
+          - relationships:
+              to: ref('dim_product')
+              field: product_key
+
+      - name: date_key
+        tests:
+          - relationships:
+              to: ref('dim_date')
+              field: date_key

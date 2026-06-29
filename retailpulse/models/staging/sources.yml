@@ -1,0 +1,23 @@
+# version: 2
+
+# sources:
+#   - name: bronze
+#     database: ECOMMERCEDB
+#     schema: BRONZE
+
+#     tables:
+#       - name: orders_raw
+
+version: 2
+
+sources:
+  - name: bronze
+    database: ECOMMERCEDB
+    schema: BRONZE
+
+    tables:
+      - name: orders_raw
+
+   
+
+  
